@@ -49,7 +49,6 @@
             <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
-        <!-- Header -->
         <Grid>
             <StackPanel Orientation="Horizontal" Spacing="12" VerticalAlignment="Center">
                 <Border
@@ -69,7 +68,6 @@
 
         </Grid>
 
-        <!-- Hero Ring -->
         <Grid Grid.Row="1" Margin="0,18,0,18">
             <Grid
                 Width="248" Height="248"
@@ -95,7 +93,6 @@
                     Stroke="{ThemeResource SubtleFillColorTertiaryBrush}"
                     StrokeThickness="12" />
 
-                <!-- Progress arc -->
                 <Path
                     x:Name="ProgressArc"
                     Stroke="{x:Bind StatusBrush, Mode=OneWay}"
@@ -103,7 +100,6 @@
                     StrokeStartLineCap="Round"
                     StrokeEndLineCap="Round" />
 
-                <!-- Center label -->
                 <StackPanel
                     VerticalAlignment="Center"
                     HorizontalAlignment="Center"
@@ -126,7 +122,6 @@
             </Grid>
         </Grid>
 
-        <!-- Toggle with embedded shortcut hint -->
         <Button
             x:Name="ToggleButton"
             Grid.Row="2"
@@ -158,7 +153,6 @@
             </StackPanel>
         </Button>
 
-        <!-- Footer: hint -->
         <TextBlock
             Grid.Row="3"
             Margin="0,18,0,0"
