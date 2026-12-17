@@ -231,7 +231,6 @@ public sealed partial class MainWindow : Window, INotifyPropertyChanged
         PulseScale.ScaleY = 1.0;
     }
 
-
     private void RefreshAll() => RefreshAll(DateTimeOffset.Now - _lastRealMouseInput);
 
     private void RefreshAll(TimeSpan idleFor)
