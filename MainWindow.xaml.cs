@@ -131,7 +131,6 @@ public sealed partial class MainWindow : Window, INotifyPropertyChanged
             }
         }
 
-        _hotkeyRegistered = false;
         ShortcutText = "Kein Kurzbefehl";
     }
 
@@ -292,7 +291,6 @@ public sealed partial class MainWindow : Window, INotifyPropertyChanged
 
     private void UpdateArc(double progress)
     {
-        progress = Math.Clamp(progress, 0, 1);
         if (progress <= 0.001)
         {
             ProgressArc.Data = null;
